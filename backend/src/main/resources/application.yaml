@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: garment-factory
+  datasource:
+    url: jdbc:postgresql://localhost:5432/garment-factory
+    username: garment-factory
+    password: garment-factory
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
